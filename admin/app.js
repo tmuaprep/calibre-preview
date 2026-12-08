@@ -561,25 +561,25 @@ const TEMPLATES = {
     steps: [
       { subject: "Oxbridge support for {{school}} students", delay_days: 0, body: `Dear {{greeting_name}},
 
-I'm writing from Calibre Admissions. We're a team of current Oxford and Cambridge undergraduates who help students prepare for Oxford and Cambridge: the admissions tests (ESAT, TMUA and TARA), personal statements and interviews.
+I run Calibre Admissions, a team of current Oxford and Cambridge undergraduates who help students prepare for Oxbridge admissions tests, personal statements and interviews.
 
-As you'll know, Oxford moved to the UAT-UK tests this cycle, so most Oxbridge STEM and social science applicants now sit ESAT, TMUA or TARA in October. Our tutors took these papers recently and scored at the very top. We also run tmua.io, a TMUA practice platform used by more than 7,000 students.
+Now that Oxford has moved to the UAT-UK tests (ESAT, TMUA and TARA), most Oxbridge STEM and social science applicants sit the same tests, in September or October of Year 13. Our tutors sat these papers recently, and we run tmua.io, a TMUA practice platform used by more than 7,000 students.
 
-We work with counsellors at international schools, usually through a short online briefing for Year 12 students and parents, followed by mock interviews for shortlisted candidates in November and December.
+We work alongside schools' own university guidance, usually with a short online briefing for Year 12 students and parents, then mock interviews for shortlisted candidates in November and December.
 
-Would a 15-minute call be useful at some point this term? If someone else at {{school}} looks after Oxbridge applicants, I'd be grateful if you could point me to them.
+Would a 15-minute call this term be useful? If someone else at {{school}} looks after Oxbridge applicants, I'd be grateful for a pointer.
 
 Best wishes,
 {{sender_name}}` },
       { subject: "", delay_days: 5, body: `Dear {{greeting_name}},
 
-I'm following up on my note below in case it got buried. If it would help, I'm happy to send a one-page summary of the 2027 admissions test changes that you can share with students and parents, with no obligation.
+I'm bringing this back to the top of your inbox in case it got buried. If a short call isn't convenient, I'm happy to send a few lines by email on how we usually work with schools instead.
 
 Best wishes,
 {{sender_name}}` },
       { subject: "", delay_days: 8, body: `Dear {{greeting_name}},
 
-I won't keep filling your inbox, so this is my last note. If Oxbridge support would be useful for your students later in the year, just reply and I'll pick it up then.
+I'll leave it here so I'm not crowding your inbox. If support for your Oxbridge applicants would be useful later in the year, just reply to this email and I'll pick it up.
 
 With best wishes,
 {{sender_name}}` },
@@ -588,27 +588,27 @@ With best wishes,
   uk: {
     name: "UK sixth forms · intro",
     steps: [
-      { subject: "Oxbridge preparation for your sixth formers", delay_days: 0, body: `Dear {{greeting_name}},
+      { subject: "Oxbridge support for {{school}} students", delay_days: 0, body: `Dear {{greeting_name}},
 
-I'm writing from Calibre Admissions. We're a team of current Oxford and Cambridge undergraduates who support Oxbridge applicants with admissions tests, personal statements and interviews.
+I run Calibre Admissions, a team of current Oxford and Cambridge undergraduates who help students prepare for Oxbridge admissions tests, personal statements and interviews.
 
-With Oxford now using ESAT, TMUA and TARA alongside Cambridge, many of {{school}}'s applicants will be preparing for the same October tests. Our tutors sat these papers recently and scored at the very top, and we run tmua.io, a TMUA practice platform with more than 7,000 students.
+Now that Oxford has moved to the UAT-UK tests (ESAT, TMUA and TARA), most Oxbridge STEM and social science applicants sit the same tests, in September or October of Year 13. Our tutors sat these papers recently, and we run tmua.io, a TMUA practice platform used by more than 7,000 students.
 
-We work alongside sixth-form teams to add to what you already offer: an Oxbridge briefing for Year 12, in person in London or online, and subject-specific mock interviews for shortlisted students.
+We work alongside schools' own university guidance, usually with a Year 12 briefing for students and parents, in person in London or online, then mock interviews for shortlisted candidates in November and December.
 
-Would a short call be useful? If someone else coordinates Oxbridge applications at {{school}}, I'd be grateful for a pointer.
+Would a 15-minute call this term be useful? If someone else at {{school}} looks after Oxbridge applicants, I'd be grateful for a pointer.
 
 Best wishes,
 {{sender_name}}` },
       { subject: "", delay_days: 5, body: `Dear {{greeting_name}},
 
-I'm following up on my note below. If it's useful, I can send a one-page summary of the 2027 admissions test changes for your Year 12 students and parents. You'd be welcome to share it with no strings attached.
+I'm bringing this back to the top of your inbox in case it got buried. If a short call isn't convenient, I'm happy to send a few lines by email on how we usually work with schools instead.
 
 Best wishes,
 {{sender_name}}` },
       { subject: "", delay_days: 8, body: `Dear {{greeting_name}},
 
-This is my last note, as I don't want to crowd your inbox. If support for your Oxbridge applicants would help later in the year, just reply and I'll be in touch.
+I'll leave it here so I'm not crowding your inbox. If support for your Oxbridge applicants would be useful later in the year, just reply to this email and I'll pick it up.
 
 With best wishes,
 {{sender_name}}` },
