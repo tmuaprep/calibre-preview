@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Calibre Admissions · Dashboard</title>
+<link rel="icon" href="/calibre-preview/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/calibre-preview/assets/fonts/newsreader-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/calibre-preview/assets/fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/calibre-preview/assets/fonts/plus-jakarta-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/calibre-preview/admin/app.css?v=2">
+<script src="/calibre-preview/admin/demo-api.js" defer></script>
+<script src="/calibre-preview/admin/app.js?v=2" defer></script>
+</head>
+<body>
+<header class="mob-bar">
+  <div class="mob-brand">
+    <img src="/calibre-preview/favicon.svg" width="26" height="26" alt="" aria-hidden="true">
+    <span>Calibre</span>
+  </div>
+  <button id="menu-btn" class="mob-menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="sidebar">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<div id="backdrop" class="backdrop" hidden></div>
+<div class="shell">
+  <aside id="sidebar" class="side">
+    <div class="side-top">
+      <a class="brand" href="#/overview">
+        <img src="/calibre-preview/favicon.svg" width="30" height="30" alt="" aria-hidden="true">
+        <span class="brand-text">Calibre <small>Operations</small></span>
+      </a>
+      <div id="send-pill" class="send-pill paused">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="send-pill-text">Checking status…</span>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Dashboard navigation">
+      <a href="#/overview" data-route="overview">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+          Overview
+        </span>
+      </a>
+      <a href="#/enquiries" data-route="enquiries">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"/><path d="m22 8-10 6L2 8"/></svg>
+          Enquiries
+        </span>
+        <b id="enq-badge" class="badge" hidden></b>
+      </a>
+      <a href="#/contacts" data-route="contacts">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Contacts
+        </span>
+      </a>
+      <a href="#/campaigns" data-route="campaigns">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          Campaigns
+        </span>
+      </a>
+      <a href="#/activity" data-route="activity">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Activity
+        </span>
+      </a>
+      <a href="#/settings" data-route="settings">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+          Settings
+        </span>
+      </a>
+      <a href="#/audit" data-route="audit">
+        <span class="nav-label">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+          Audit log
+        </span>
+      </a>
+    </nav>
+    <div class="side-foot">
+      <div class="user-card">
+        <span id="me-avatar" class="user-avatar" aria-hidden="true">CA</span>
+        <div class="user-meta">
+          <span class="user-role">Administrator</span>
+          <div id="me" class="me">Signing in…</div>
+        </div>
+      </div>
+      <div class="side-links">
+        <a href="/calibre-preview/" class="side-link">View website ↗</a>
+        <a href="/calibre-preview/cdn-cgi/access/logout" class="side-link">Sign out</a>
+      </div>
+    </div>
+  </aside>
+  <main id="view" class="view" aria-live="polite"></main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="modal"><div id="modal-body"></div></dialog>
+</body>
+</html>
