@@ -1,0 +1,4 @@
+/* Without JavaScript the letter portal can't zoom, so show the site directly. */
+.portal { height: auto; }
+.portal-pin { position: static; height: auto; }
+.portal-veil, .portal-enter, .portal-anchor { display: none; }
